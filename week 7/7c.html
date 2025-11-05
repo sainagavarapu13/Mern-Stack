@@ -1,0 +1,56 @@
+<html>
+<body>
+<script>
+
+	var a = [10 , 20 , 30, 40 , 50 , 60];
+	document.write(a+"<br>");
+
+	document.write(a.length+"<br>");
+
+	a.push(8092);
+	document.write(a+"<br>");
+
+	a.pop();
+	document.write("After pop :- "+a+"<br>");
+
+	a.unshift(123);
+	document.write("After Unshift :- "+a+"<br>");
+
+	a.shift();
+	document.write("After shift :- " + a + "<br>");
+
+	var b = [70, 80];
+	var c = a.concat(b);
+	document.write("After concat :- " + c + "<br>");
+	
+	document.write("Join with - :- " + a.join(" << ") + "<br>");
+
+	var sliced = a.slice(1, 4);
+	document.write("Slice(1,4) :- " + sliced + "<br>");
+	
+	a.splice(2, 1, 999);  
+	document.write("After splice :- " + a + "<br>");
+	
+	document.write("Index of 40 :- " + a.indexOf(40) + "<br>");
+
+	a.push(20);
+	document.write("Last Index of 20 :- " + a.lastIndexOf(20) + 	"<br>");
+
+	document.write("Includes 50 ? :- " + a.includes(50) + "<br>");
+
+	a.reverse();
+	document.write("After reverse :- " + a + "<br>");
+	a.reverse(); 
+	
+	a.sort();
+	document.write("After sort :- " + a + "<br>");
+	
+	var doubled = a.map(x => x * 2);
+	document.write("Map doubled :- " + doubled + "<br>");
+	
+	var filtered = a.filter(x => x > 30);
+	document.write("Filter >30 :- " + filtered + "<br>");
+
+</script>
+</body>
+</html>

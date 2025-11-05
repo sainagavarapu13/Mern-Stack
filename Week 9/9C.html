@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form Validation</title>
+  <script>
+    function validateForm() {
+      // Get values
+      let name = document.getElementById("name").value.trim();
+      let mobile = document.getElementById("mobile").value.trim();
+      let email = document.getElementById("email").value.trim();
+
+      // Regex patterns
+      let namePattern = /^[A-Za-z][A-Za-z0-9]{5,}$/; // starts with alphabet + min 6 chars
+      let mobilePattern = /^[0-9]{10}$/; // exactly 10 digits
+      let emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-z]{2,}$/; // simple email format
+
+      // Validation checks
+      if (!namePattern.test(name)) {
+        alert("Invalid Name! Name must start with an alphabet, followed by alphanumeric, and be at least 6 characters long.");
+        return false;
+      }
+      if (!mobilePattern.test(mobile)) {
+        alert("Invalid Mobile! Mobile number must be exactly 10 digits.");
+        return false;
+      }
+      if (!emailPattern.test(email)) {
+        alert("Invalid Email! Please enter in correct format (example@domain.com).");
+        return false;
+      }
+
+      alert("All fields are valid!");
+      return true;
+    }
+  </script>
+</head>
+<body>
+  <h2>Registration Form</h2>
+  <form onsubmit="return validateForm()">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="mobile">Mobile:</label><br>
+    <input type="text" id="mobile" name="mobile" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="text" id="email" name="email" required><br><br>
+
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>

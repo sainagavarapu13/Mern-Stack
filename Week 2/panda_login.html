@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neumorphic Login</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #e6e7ee;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .neumorphic-card {
+            background: #e6e7ee;
+            border-radius: 20px;
+            box-shadow: 8px 8px 15px #a3b1c6, -8px -8px 15px #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            width: 300px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #4d4d4d;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .neumorphic-input {
+            background: #e6e7ee;
+            border: none;
+            border-radius: 20px;
+            box-shadow: inset 5px 5px 10px #a3b1c6, inset -5px -5px 10px #ffffff;
+            padding: 15px;
+            margin: 10px 0;
+            width: 100%;
+            font-size: 14px;
+            color: #4d4d4d;
+            outline: none;
+        }
+
+        .neumorphic-input::placeholder {
+            color: #a3b1c6;
+        }
+
+        .neumorphic-button {
+            background: #e6e7ee;
+            border: none;
+            border-radius: 20px;
+            box-shadow: 5px 5px 10px #a3b1c6, -5px -5px 10px #ffffff;
+            padding: 12px 30px;
+            margin-top: 20px;
+            color: #4d4d4d;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .neumorphic-button:active {
+            box-shadow: inset 5px 5px 10px #a3b1c6, inset -5px -5px 10px #ffffff;
+        }
+    </style>
+</head>
+<body>
+    <div class="neumorphic-card">
+        <h1>Login</h1>
+        <input type="text" class="neumorphic-input" placeholder="Username">
+        <input type="password" class="neumorphic-input" placeholder="Password">
+        <button class="neumorphic-button">Sign In</button>
+    </div>
+</body>
+</html>

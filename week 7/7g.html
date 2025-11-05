@@ -1,0 +1,17 @@
+<html>
+<body>
+<script>
+	let regex = /hello/gi;
+	var str = "Hello World, hello JavaScript";
+
+	document.write("Global : " + regex.global + "<br>");
+	document.write("test : " + regex.test(str) + "<br>");
+	document.write("Exec : " + regex.exec(str) + "<br>");
+	document.write("tostring : " + regex.toString() + "<br>");
+
+	document.write("IgnoreCase : " + regex.ignoreCase + "<br>");
+	document.write("Multiline : " + regex.multiline + "<br>");
+	document.write("Source : " + regex.source + "<br>");
+</script>
+</body>
+</html>

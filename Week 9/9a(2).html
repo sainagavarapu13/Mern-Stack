@@ -1,0 +1,25 @@
+<html>
+<head>
+	<script>
+		function fib(){
+			var a = parseInt(prompt("Enter a number"));
+			var x = 0;
+			var y =1;
+			a=a-2;
+			document.write(x+" ");
+			document.write(y+" ");
+			var c =0;
+			while(a>0){
+			c= x+y;
+			document.write(c+" ");
+			x=y;
+			y=c;
+			a--;
+			}
+
+		}
+	</script>
+</head>
+<body onload="fib();">
+</body>
+</html>
